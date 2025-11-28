@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv venv)",
+      "Bash(venvScriptsactivate)",
+      "Bash(call venv\\Scripts\\activate.bat)",
+      "Bash(python -m pip install django djangorestframework djangorestframework-simplejwt pillow python-decouple django-cors-headers)",
+      "Bash(django-admin startproject estore .)",
+      "Bash(python manage.py startapp products)",
+      "Bash(python manage.py startapp orders)",
+      "Bash(python manage.py startapp cart)",
+      "Bash(python manage.py startapp users)",
+      "Bash(dir)",
+      "Bash(python manage.py makemigrations)",
+      "Bash(python manage.py migrate)",
+      "Bash(python -m pip install django-filter)",
+      "Bash(python manage.py test)",
+      "Bash(python manage.py test products.tests.CategoryTests.test_get_categories)",
+      "Bash(python manage.py test products.tests.ProductTests.test_get_products)",
+      "Bash(python manage.py test --verbosity=2)",
+      "Bash(python manage.py test --verbosity=1)",
+      "Bash(python manage.py test cart.tests.CartTests.test_add_to_cart)",
+      "Bash(python manage.py test --verbosity=0)",
+      "Bash(python manage.py test cart.tests.CouponTests.test_apply_coupon -v 2)",
+      "Bash(python manage.py test cart.tests.CouponTests.test_apply_coupon)",
+      "Bash(python manage.py test products.tests.ProductTests.test_create_product_authenticated)",
+      "Bash(curl -X GET http://localhost:8000/api/products/categories/ -H \"Accept: application/json\")",
+      "Bash(curl -X POST http://localhost:8000/api/auth/register/ -H \"Content-Type: application/json\" -d '{\"\"username\"\": \"\"testuser\"\", \"\"email\"\": \"\"test@example.com\"\", \"\"password\"\": \"\"testpass123\"\", \"\"password_confirm\"\": \"\"testpass123\"\"}')",
+      "Bash(curl -X POST http://localhost:8000/api/products/ -H \"Content-Type: application/json\" -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY0MzAzOTY1LCJpYXQiOjE3NjQzMDAzNjUsImp0aSI6IjQ1N2U0ZWQwM2Q2ZDRkZWI5NTljNmQ3MmIyZWYxMjhhIiwidXNlcl9pZCI6IjEifQ.rogMkmkfAQWM8pMpdJDWVgVqxHYampSdcZijuWdWlHU\" -d '{\"\"name\"\": \"\"Test Product\"\", \"\"description\"\": \"\"A test product\"\", \"\"price\"\": \"\"29.99\"\", \"\"category\"\": 1, \"\"brand\"\": \"\"TestBrand\"\", \"\"sku\"\": \"\"TEST001\"\", \"\"stock_quantity\"\": 100}')",
+      "Bash(curl -X GET http://localhost:8000/api/products/ -H \"Accept: application/json\")",
+      "Bash(curl -X GET http://localhost:8000/api/products/ -H \"Accept: application/json\" -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY0MzAzOTY1LCJpYXQiOjE3NjQzMDAzNjUsImp0aSI6IjQ1N2U0ZWQwM2Q2ZDRkZWI5NTljNmQ3MmIyZWYxMjhhIiwidXNlcl9pZCI6IjEifQ.rogMkmkfAQWM8pMpdJDWVgVqxHYampSdcZijuWdWlHU\")",
+      "Bash(curl -X POST http://localhost:8000/api/products/ -H \"Content-Type: application/json\" -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY0MzAzOTY1LCJpYXQiOjE3NjQzMDAzNjUsImp0aSI6IjQ1N2U0ZWQwM2Q2ZDRkZWI5NTljNmQ3MmIyZWYxMjhhIiwidXNlcl9pZCI6IjEifQ.rogMkmkfAQWM8pMpdJDWVgVqxHYampSdcZijuWdWlHU\" -d '{\"\"name\"\": \"\"Test Product\"\", \"\"description\"\": \"\"A test product\"\", \"\"price\"\": \"\"29.99\"\", \"\"category\"\": 1, \"\"brand\"\": \"\"TestBrand\"\", \"\"sku\"\": \"\"TEST002\"\", \"\"stock_quantity\"\": 100}')",
+      "Bash(curl -X POST http://localhost:8000/api/products/categories/ -H \"Content-Type: application/json\" -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY0MzAzOTY1LCJpYXQiOjE3NjQzMDAzNjUsImp0aSI6IjQ1N2U0ZWQwM2Q2ZDRkZWI5NTljNmQ3MmIyZWYxMjhhIiwidXNlcl9pZCI6IjEifQ.rogMkmkfAQWM8pMpdJDWVgVqxHYampSdcZijuWdWlHU\" -d '{\"\"name\"\": \"\"Electronics\"\", \"\"description\"\": \"\"Electronic devices\"\"}')",
+      "Bash(python manage.py check)",
+      "Bash(curl -X GET http://localhost:8000/api/ -H \"Accept: application/json\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
